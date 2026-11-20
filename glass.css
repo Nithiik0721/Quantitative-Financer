@@ -1,0 +1,25 @@
+html, body, [class*="css"], .stApp {font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#19283d}
+.stApp {background:radial-gradient(ellipse at 10% 10%,#cee7ff 0,transparent 48%),radial-gradient(ellipse at 95% 28%,#ded8ff 0,transparent 43%),radial-gradient(ellipse at 55% 95%,#d8f5ee 0,transparent 42%),#f1f5fc;background-attachment:fixed}
+[data-testid="stHeader"] {background:transparent}
+[data-testid="stSidebar"] {background:rgba(246,250,255,.66);backdrop-filter:blur(35px) saturate(150%);border-right:1px solid rgba(255,255,255,.9)}
+.block-container {padding-top:3rem;max-width:1440px}
+h1 {font-size:clamp(2.2rem,4vw,3.8rem)!important;font-weight:700!important;letter-spacing:-.055em!important;line-height:1.1!important;padding-top:.7rem!important}
+h2,h3 {letter-spacing:-.035em!important}
+.eyebrow {font-size:.8rem;letter-spacing:.18em;font-weight:700;color:#506788}
+.hero-sub {font-size:1.2rem;color:#52627b;margin:.6rem 0 1.7rem}
+[data-testid="stMetric"] {background:linear-gradient(135deg,rgba(255,255,255,.79),rgba(255,255,255,.38));border:1px solid rgba(255,255,255,.95);border-radius:24px;padding:1.25rem;box-shadow:0 9px 28px rgba(49,75,120,.06),inset 0 1px 0 white;backdrop-filter:blur(20px);margin-bottom:.7rem}
+[data-testid="stMetricValue"] {font-size:1.9rem;font-weight:600;letter-spacing:-.04em}
+[data-testid="stMetricLabel"] {color:#52627b}
+[data-testid="stPlotlyChart"], [data-testid="stDataFrame"], [data-testid="stExpander"] {background:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.9);border-radius:24px;overflow:hidden;box-shadow:0 8px 32px rgba(49,75,120,.04)}
+.stButton button,.stDownloadButton button {border-radius:14px;min-height:2.8rem;border:1px solid rgba(255,255,255,.9);background:rgba(255,255,255,.7);color:#233650;box-shadow:0 4px 12px rgba(49,75,120,.06)}
+.stButton button[kind="primary"] {background:linear-gradient(135deg,#008bff,#0067ed);color:white;border:1px solid #58a9ff;box-shadow:0 5px 18px #007aff30}
+.stButton button:disabled {opacity:.45}
+button[data-baseweb="tab"] {font-size:.95rem;padding:.7rem 1.2rem;border-radius:16px}
+[data-baseweb="tab-list"] {background:rgba(255,255,255,.45);border-radius:18px;padding:.3rem;gap:.2rem;margin:1rem 0}
+button[aria-selected="true"][data-baseweb="tab"] {background:rgba(255,255,255,.9);box-shadow:0 3px 12px #405e7c12}
+[data-baseweb="tab-highlight"],[data-baseweb="tab-border"] {display:none}
+.welcome {background:linear-gradient(120deg,#ffffff99,#ffffff40);border:1px solid white;border-radius:32px;padding:3rem;margin:2rem 0;backdrop-filter:blur(30px)}
+.welcome h2 {font-size:2.4rem;line-height:1.15}.welcome p {color:#52627b;margin-top:1rem}
+[data-testid="stCaptionContainer"] {color:#52627b}
+@media(max-width:700px) {.block-container{padding:2rem 1rem}.welcome{padding:1.7rem}[data-testid="stMetric"]{padding:.9rem}}
+@media(prefers-reduced-motion:reduce) {*{animation:none!important;transition:none!important}}
